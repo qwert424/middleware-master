@@ -1,0 +1,182 @@
+{
+  "title": "主流中间件与框架",
+  "author": "AI大全栈（扩展版）",
+  "description": "从面向服务架构与分布式系统讲起，系统拆解 RPC 的组成与协议，深入 Dubbo 3 的服务发布、服务调用、容错治理、SPI 扩展与高级特性；并覆盖 ZooKeeper、注册中心选型、分布式锁与分布式 ID、Kafka、RabbitMQ、Redis、ShardingSphere、XXL-JOB、Elasticsearch 等主流中间件，最终落到选型方法论与综合架构实战，共 37 讲。",
+  "playerPath": "AI大全栈 / Java / 主流中间件与框架",
+  "resourceUrl": "https://gitee.com/dev-edu/spring-cloud",
+  "skills": [
+    "面向服务架构",
+    "分布式系统",
+    "RPC原理",
+    "序列化与协议",
+    "Apache Dubbo",
+    "Dubbo服务发布",
+    "Dubbo服务调用",
+    "Dubbo容错",
+    "Dubbo SPI",
+    "服务治理",
+    "ZooKeeper",
+    "注册中心选型",
+    "分布式锁",
+    "分布式ID",
+    "Kafka",
+    "RabbitMQ",
+    "Redis",
+    "ShardingSphere",
+    "XXL-JOB",
+    "Elasticsearch",
+    "中间件选型"
+  ],
+  "type": "录播",
+  "status": "已上架",
+  "catalog": [
+    {
+      "title": "课程导言",
+      "showIndex": true
+    },
+    {
+      "title": "面向服务架构和分布式系统",
+      "showIndex": true
+    },
+    {
+      "title": "RPC架构和组成结构",
+      "showIndex": true
+    },
+    {
+      "title": "序列化与通信协议",
+      "showIndex": true
+    },
+    {
+      "title": "服务治理全景",
+      "showIndex": true
+    },
+    {
+      "title": "分布式服务框架Dubbo：架构与核心概念",
+      "showIndex": true
+    },
+    {
+      "title": "Dubbo与注册中心",
+      "showIndex": true
+    },
+    {
+      "title": "Dubbo服务发布",
+      "showIndex": true
+    },
+    {
+      "title": "Dubbo服务调用",
+      "showIndex": true
+    },
+    {
+      "title": "Dubbo服务容错与管理",
+      "showIndex": true
+    },
+    {
+      "title": "Dubbo配置体系与SPI机制",
+      "showIndex": true
+    },
+    {
+      "title": "Dubbo高级特性",
+      "showIndex": true
+    },
+    {
+      "title": "Dubbo服务治理实战",
+      "showIndex": true
+    },
+    {
+      "title": "Dubbo 3 与Triple协议",
+      "showIndex": true
+    },
+    {
+      "title": "Dubbo与Spring Cloud Alibaba整合与选型",
+      "showIndex": true
+    },
+    {
+      "title": "Dubbo实战：图书管理系统Dubbo化改造",
+      "showIndex": true
+    },
+    {
+      "title": "ZooKeeper入门与分布式协调",
+      "showIndex": true
+    },
+    {
+      "title": "注册中心对比与选型",
+      "showIndex": true
+    },
+    {
+      "title": "分布式锁与分布式ID",
+      "showIndex": true
+    },
+    {
+      "title": "消息中间件概述与选型",
+      "showIndex": true
+    },
+    {
+      "title": "Kafka架构与核心概念",
+      "showIndex": true
+    },
+    {
+      "title": "Kafka生产者与消费者实战",
+      "showIndex": true
+    },
+    {
+      "title": "Kafka高可用与Exactly-Once",
+      "showIndex": true
+    },
+    {
+      "title": "RabbitMQ架构与实战",
+      "showIndex": true
+    },
+    {
+      "title": "Redis核心数据结构与使用场景",
+      "showIndex": true
+    },
+    {
+      "title": "Redis持久化、内存淘汰与高可用",
+      "showIndex": true
+    },
+    {
+      "title": "Redis集群与缓存一致性",
+      "showIndex": true
+    },
+    {
+      "title": "Redis高阶：分布式锁、限流与热Key",
+      "showIndex": true
+    },
+    {
+      "title": "ShardingSphere分库分表",
+      "showIndex": true
+    },
+    {
+      "title": "读写分离与数据迁移",
+      "showIndex": true
+    },
+    {
+      "title": "XXL-JOB分布式任务调度",
+      "showIndex": true
+    },
+    {
+      "title": "Elasticsearch入门与搜索实践",
+      "showIndex": true
+    },
+    {
+      "title": "限流熔断中间件对比",
+      "showIndex": true
+    },
+    {
+      "title": "链路追踪与日志体系",
+      "showIndex": true
+    },
+    {
+      "title": "中间件选型方法论",
+      "showIndex": true
+    },
+    {
+      "title": "综合实战：从单体到分布式中间件体系",
+      "showIndex": true
+    },
+    {
+      "title": "课程总结",
+      "showIndex": true
+    }
+  ]
+}
